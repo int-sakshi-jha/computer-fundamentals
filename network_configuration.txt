@@ -1,0 +1,6 @@
+Task 1 O/P:-IP address of wikipedia.org is 103.102.166.224
+Task2 :- Total no of hops=9
+Task 3:- Request Method - GET
+         Status Code - 200 OK
+         Remote Address -20.207.73.82:443
+         content-type - text/html; charset=utf-8
